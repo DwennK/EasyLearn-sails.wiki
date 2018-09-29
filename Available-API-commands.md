@@ -1,0 +1,34 @@
+# Postman
+You can use [Postman](https://www.getpostman.com/) to easily make resquest to this API.
+
+You can also make requests directly from your web browser if you want, and you'll get the results as JSON.
+When _creating/updating/deleting_ new datas, you'll receive the data _created/updated/deleted_ as a response.
+
+## Get available lessons (only once the user is connected)
+
+`
+GET /categories/find
+`
+
+You will receive all the categories.
+
+## Get cards from a lesson
+`
+GET /cartes/find?limit=XX
+`
+
+Where `XX` is the number of cards you want to get, provided there is enough already created.
+If you do not specify the number of cards you want, the default number is 20.
+
+A user can only find his own cards.
+
+
+##  Modify cards compartiment from a specific lesson
+`
+GET /cartes/update/?numMotsRecto=XX&numMotsVerso=XX
+`
+
+Where `XX` is the number of cards you want to get, provided there is enough already created.
+If you do not specify the number of cards you want, the default number is 20.
+
+A user can only update his own cards.
