@@ -4,6 +4,17 @@ You can use [Postman](https://www.getpostman.com/) to easily make resquest to th
 You can also make requests directly from your web browser if you want, and you'll get the results as JSON.
 When _creating/updating/deleting_ new datas, you'll receive the data _created/updated/deleted_ as a response.
 
+## Connect to the API and get a token
+To connect, you have to send a PUT resquest to the login API endpoint
+`
+PUT /api/v1/entrance/login
+`
+in header, you have to send these values: 
+emailAddress : YOUREMAIL
+password : YOURPASSWORD
+You will receive the TOKEN, by the response header.
+
+
 ## Get available lessons (only once the user is connected)
 
 `
