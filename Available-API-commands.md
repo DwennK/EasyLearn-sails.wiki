@@ -1,4 +1,4 @@
-# Postman
+## Postman
 You can use [Postman](https://www.getpostman.com/) to easily make resquest to this API.
 
 You can also make requests directly from your web browser if you want, and you'll get the results as JSON.
@@ -14,11 +14,13 @@ You will receive all the categories.
 
 ## Get cards from a lesson
 `
-GET /cartes/find?limit=XX
+GET /cartes/find?limit=XX?numCategories=YY
 `
 
 Where `XX` is the number of cards you want to get, provided there is enough already created.
 If you do not specify the number of cards you want, the default number is 20.
+
+Where `YY` is the identifier of the category model's card you want to get..
 
 A user can only find his own cards.
 
