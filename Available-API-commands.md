@@ -16,6 +16,8 @@ emailAddress : YOUREMAIL
 password : YOURPASSWORD
 You will receive the TOKEN, by the response header.
 
+Here is a picture to show you how : ![Postman Connect](http://image.noelshack.com/fichiers/2018/40/5/1538734898-screenshot-1.png)
+
 
 ## Get available lessons (only once the user is connected)
 
