@@ -6,9 +6,11 @@ When _creating/updating/deleting_ new datas, you'll receive the data _created/up
 
 ## Connect to the API and get a token
 To connect, you have to send a PUT resquest to the login API endpoint
+
 `
 PUT /api/v1/entrance/login
 `
+
 in header, you have to send these values: 
 emailAddress : YOUREMAIL
 password : YOURPASSWORD
