@@ -51,14 +51,12 @@ Where `YY` is the identifier of the category model's card you want to get..
 
 A user can only find his own cards.
 
---------------------------
+
 ## Get all the words of the current user.
 `
 GET /mots/find
 `
 
-
---------------------------
 
 
 ##  Modify cards compartiment from a specific lesson
