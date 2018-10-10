@@ -23,9 +23,10 @@ PUT /api/v1/entrance/login
 
 in header, you have to send these values: 
 
-emailAddress : YOUREMAIL
+`emailAddress : YOUREMAIL`
 
-password : YOURPASSWORD
+`password : YOURPASSWORD`
+
 You will receive the TOKEN, by the response header.
 
 Here is a picture to show you how : ![Postman Connect](http://image.noelshack.com/fichiers/2018/40/5/1538734898-screenshot-1.png)
