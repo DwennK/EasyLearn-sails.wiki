@@ -47,7 +47,7 @@ GET /cartes/find?limit=XX?numCategories=YY
 Where `XX` is the number of cards you want to get, provided there is enough already created.
 If you do not specify the number of cards you want, the default number is 20.
 
-Where `YY` is the identifier of the category model's card you want to get..
+Where `YY` is the identifier of the category model's card you want to get.
 
 A user can only find his own cards.
 
@@ -61,10 +61,11 @@ GET /mots/find
 
 ##  Modify cards compartiment from a specific lesson
 `
-GET /cartes/update/?numMotsRecto=XX&numMotsVerso=XX
+GET /cartes/update/1/?numMotsRecto=XX&numMotsVerso=YY&compartiment=ZZ
 `
 
-Where `XX` is the number of cards you want to get, provided there is enough already created.
-If you do not specify the number of cards you want, the default number is 20.
+Where `XX`  and `YY` is the ID of the word you want to modify.
+
+`ZZ` Is the Compartiment you want to move the card to.
 
 A user can only update his own cards.
