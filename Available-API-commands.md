@@ -7,11 +7,10 @@ When _creating/updating/deleting_ new datas, you'll receive the data _created/up
 ## Credentials
 Here is a test account that have ~25 cards in the category 2. (School)
 
-`
-E-mail : Dwenn@live.fr
 
-Password : Dwenn
-`
+`E-mail : Dwenn@live.fr`
+`Password : Dwenn`
+
 
 
 ## Connect to the API and get a token
