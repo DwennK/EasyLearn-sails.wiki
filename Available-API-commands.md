@@ -4,6 +4,15 @@ You can use [Postman](https://www.getpostman.com/) to easily make resquest to th
 You can also make requests directly from your web browser if you want, and you'll get the results as JSON.
 When _creating/updating/deleting_ new datas, you'll receive the data _created/updated/deleted_ as a response.
 
+## Credentials
+Here is a test account that have ~25 cards in the category 2. (School)
+
+`
+E-mail : Dwenn@live.fr
+Password : Dwenn
+`
+
+
 ## Connect to the API and get a token
 To connect, you have to send a PUT resquest to the login API endpoint
 
