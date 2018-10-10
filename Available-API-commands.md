@@ -31,6 +31,8 @@ You will receive the TOKEN, by the response header.
 
 Here is a picture to show you how : ![Postman Connect](http://image.noelshack.com/fichiers/2018/40/5/1538734898-screenshot-1.png)
 
+***
+
 
 ## Get available lessons (only once the user is connected)
 
@@ -53,12 +55,12 @@ Where `YY` is the identifier of the category model's card you want to get..
 A user can only find his own cards.
 
 --------------------------
-## Get all word owned by the user
+## Get all the words of the current user.
 `
 GET /mots/find
 `
 
-Get all the words of the current user.
+
 --------------------------
 
 
