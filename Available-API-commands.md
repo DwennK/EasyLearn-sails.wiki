@@ -22,7 +22,9 @@ PUT /api/v1/entrance/login
 `
 
 in header, you have to send these values: 
+
 emailAddress : YOUREMAIL
+
 password : YOURPASSWORD
 You will receive the TOKEN, by the response header.
 
