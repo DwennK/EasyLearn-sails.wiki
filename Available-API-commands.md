@@ -1,10 +1,10 @@
-## Postman
+# Postman
 You can use [Postman](https://www.getpostman.com/) to easily make resquest to this API.
 
 You can also make requests directly from your web browser if you want, and you'll get the results as JSON.
 When _creating/updating/deleting_ new datas, you'll receive the data _created/updated/deleted_ as a response.
 
-## Credentials
+# Credentials
 Here is a test account that have ~25 cards in the category 2. (School)
 
 
@@ -14,7 +14,7 @@ Here is a test account that have ~25 cards in the category 2. (School)
 
 
 
-## Connect to the API and get a token
+# Connect to the API and get a token
 To connect, you have to send a PUT resquest to the login API endpoint
 
 `
@@ -31,7 +31,7 @@ You will receive the TOKEN, by the response header.
 
 Here is a picture to show you how : ![Postman Connect](http://image.noelshack.com/fichiers/2018/40/5/1538734898-screenshot-1.png)
 
-## Get available lessons (only once the user is connected)
+# Get available lessons (only once the user is connected)
 
 `
 GET /categories/find
@@ -39,7 +39,7 @@ GET /categories/find
 
 You will receive all the categories.
 
-## Get cards from a lesson
+# Get cards from a lesson
 `
 GET /cartes/find?limit=XX&numCategories=YY
 `
@@ -51,9 +51,9 @@ Where `YY` is the identifier of the category model's card you want to get.
 
 A user can only find his own cards.
 
-**Response exemple : **
+### Response exemple : 
 
-**> ![https://image.noelshack.com/fichiers/2019/05/3/1548886052-screenshot-1.png](https://image.noelshack.com/fichiers/2019/05/3/1548886052-screenshot-1.png)**
+![https://image.noelshack.com/fichiers/2019/05/3/1548886052-screenshot-1.png](https://image.noelshack.com/fichiers/2019/05/3/1548886052-screenshot-1.png)**
 
 
 ## Get all the words of the current user.
