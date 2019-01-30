@@ -41,7 +41,7 @@ You will receive all the categories.
 
 ## Get cards from a lesson
 `
-GET /cartes/find?limit=XX?numCategories=YY
+GET /cartes/find?limit=XX&numCategories=YY
 `
 
 Where `XX` is the number of cards you want to get, provided there is enough already created.
