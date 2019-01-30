@@ -50,6 +50,34 @@ If you do not specify the number of cards you want, the default number is 20.
 Where `YY` is the identifier of the category model's card you want to get.
 
 A user can only find his own cards.
+Response exemple : 
+`[
+  {
+    "id": 6,
+    "compartiment": 3,
+    "nbFois": 0,
+    "numCategories": {
+      "id": 2,
+      "libelle": "School",
+      "numUtilisateurs": 1
+    },
+    "numMotsRecto": {
+      "id": 7,
+      "libelle": "Règle",
+      "numLangues": {
+        "id": 1,
+        "libelle": "French"
+      }
+    },
+    "numMotsVerso": {
+      "id": 9,
+      "libelle": "Regola",
+      "numLangues": {
+        "id": 3,
+        "libelle": "Italian"
+      }
+    }
+  },`
 
 
 ## Get all the words of the current user.
