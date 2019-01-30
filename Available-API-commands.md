@@ -51,9 +51,9 @@ Where `YY` is the identifier of the category model's card you want to get.
 
 A user can only find his own cards.
 
-### Response exemple : 
+**Response exemple : **
 
-![https://image.noelshack.com/fichiers/2019/05/3/1548886052-screenshot-1.png](https://image.noelshack.com/fichiers/2019/05/3/1548886052-screenshot-1.png)
+**> ![https://image.noelshack.com/fichiers/2019/05/3/1548886052-screenshot-1.png](https://image.noelshack.com/fichiers/2019/05/3/1548886052-screenshot-1.png)**
 
 
 ## Get all the words of the current user.
