@@ -59,12 +59,12 @@ GET /mots/find
 
 
 
-##  Modify cards compartiment from a specific lesson
+##  Update Cards
 `
-GET /cartes/update/1/?numMotsRecto=XX&numMotsVerso=YY&compartiment=ZZ
+GET /cartes/update/?id=1&numMotsRecto=XX&numMotsVerso=YY&compartiment=ZZ
 `
 
-Where `XX`  and `YY` is the ID of the word you want to modify.
+Where `XX`  and `YY` is the ID of the word you want to modify. (It's useful if you created a card with the wrong word IDs)
 
 `ZZ` Is the Compartiment you want to move the card to.
 
